@@ -6909,16 +6909,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v1.44.4",
+            "version": "v1.44.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "4d400421528e9fa40caaffcf7824c172526dd99d"
+                "reference": "b1f009c449e435a0384814e67205d9190a4d050e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/4d400421528e9fa40caaffcf7824c172526dd99d",
-                "reference": "4d400421528e9fa40caaffcf7824c172526dd99d",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/b1f009c449e435a0384814e67205d9190a4d050e",
+                "reference": "b1f009c449e435a0384814e67205d9190a4d050e",
                 "shasum": ""
             },
             "require": {
@@ -6971,7 +6971,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v1.44.4"
+                "source": "https://github.com/twigphp/Twig/tree/v1.44.8"
             },
             "funding": [
                 {
@@ -6983,7 +6983,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2021-05-16T12:11:20+00:00"
+            "time": "2024-09-09T17:17:16+00:00",
+            "published-time": "2024-09-09T17:52:18+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -8308,23 +8309,23 @@
     "minimum-stability": "stable",
     "stability-flags": {
         "apigen/apigen": 0,
-        "phpunit/php-invoker": 0,
+        "greencape/coding-standards": 0,
         "greencape/joomla-cli": 0,
         "greencape/phing-tasks": 0,
-        "greencape/coding-standards": 0,
+        "phpunit/php-invoker": 0,
+        "roave/security-advisories": 20,
         "zendframework/zend-cache": 0,
         "zendframework/zend-config": 0,
+        "zendframework/zend-eventmanager": 0,
         "zendframework/zend-filter": 0,
         "zendframework/zend-i18n": 0,
         "zendframework/zend-serializer": 0,
         "zendframework/zend-servicemanager": 0,
-        "zendframework/zend-stdlib": 0,
-        "zendframework/zend-eventmanager": 0,
-        "roave/security-advisories": 20
+        "zendframework/zend-stdlib": 0
     },
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
-    "plugin-api-version": "2.1.0"
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }
